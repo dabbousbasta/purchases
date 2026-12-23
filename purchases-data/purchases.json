@@ -3126,13 +3126,13 @@
     "invoiceYear": 2026,
     "date": "5/12/2026",
     "dateSort": 20261205,
-    "currency": "USD",
+    "currency": "EUR",
     "supplier": "عازار عازار 25611",
     "item": "كباس كرسي TERMOLADA 471A اتوماتيك انكستر",
     "qty": "9.00",
     "uprice": "30.97",
-    "printStamp": "261207_145507",
-    "sourceFile": "PI-1498_400027_261207_145507.DOCX",
+    "printStamp": "261223_080626",
+    "sourceFile": "PI-1498_400027_261223_080626.DOCX",
     "itemOrder": 1
   },
   {
@@ -3140,13 +3140,13 @@
     "invoiceYear": 2026,
     "date": "5/12/2026",
     "dateSort": 20261205,
-    "currency": "USD",
+    "currency": "EUR",
     "supplier": "عازار عازار 25611",
     "item": "شاسي بيديه TERMOLADA 1820",
     "qty": "9.00",
     "uprice": "20.98",
-    "printStamp": "261207_145507",
-    "sourceFile": "PI-1498_400027_261207_145507.DOCX",
+    "printStamp": "261223_080626",
+    "sourceFile": "PI-1498_400027_261223_080626.DOCX",
     "itemOrder": 2
   },
   {
